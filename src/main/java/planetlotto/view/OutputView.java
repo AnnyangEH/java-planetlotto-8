@@ -44,4 +44,8 @@ public class OutputView {
     public static void printErrorMessage(final String message) {
         System.out.printf("[ERROR] %s%n", message);
     }
+
+    public static void printNewLine() {
+        System.out.print("\n");
+    }
 }

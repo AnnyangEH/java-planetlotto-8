@@ -4,9 +4,9 @@ import java.util.HashSet;
 import java.util.List;
 
 public class Lotto {
-    private static final int MAX_SIZE = 5;
-    private static final int MIN = 1;
-    private static final int MAX = 30;
+    public static final int MAX_SIZE = 5;
+    public static final int MIN = 1;
+    public static final int MAX = 30;
 
     private final List<Integer> numbers;
 
@@ -21,8 +21,9 @@ public class Lotto {
         }
 
         HashSet<Integer> uniqueNumbers = new HashSet<>(numbers);
-        if (uniqueNumbers.size() != numbers.size())
+        if (uniqueNumbers.size() != numbers.size()) {
             throw new IllegalArgumentException("로또는 중복될 수 없습니다.");
+        }
 
         boolean outRange = numbers.stream().anyMatch(n -> n < MIN || n > MAX);
         if (outRange) {
@@ -30,7 +31,7 @@ public class Lotto {
         }
     }
 
-    public List<Integer> getNumbers () {
+    public List<Integer> getNumbers() {
         return numbers;
     }
 }
