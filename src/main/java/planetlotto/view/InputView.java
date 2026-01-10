@@ -18,7 +18,7 @@ public class InputView {
     }
 
     public static List<Integer> askWinningLotto() {
-        System.out.println("지난 주 당첨 번호를 입력해 주세요.");
+        System.out.println("당첨 번호를 입력해 주세요.");
         try {
             return Arrays.stream(Console.readLine()
                             .split(","))
