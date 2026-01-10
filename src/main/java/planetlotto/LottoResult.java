@@ -22,19 +22,11 @@ public class LottoResult {
         resultCounts.put(rank, resultCounts.get(rank) + 1);
     }
 
-    public int getCount(Rank rank) {
-        return resultCounts.get(rank);
+    public Map<Rank, Integer> getResultCounts () {
+        return resultCounts;
     }
 
-    public static <Rank extends Enum<Rank>,Integer > Map < Integer, Integer > convertEnumMapToIntegerMap(EnumMap < Rank, Integer > enumMap) {
-        Map<Integer, Integer> resultMap = new HashMap<>();
-
-        for (Map.Entry<Rank, Integer> entry : resultCounts.entrySet()) {
-            Integer keyAsInt = entry.getKey().o
-            Integer value = entry.getValue();
-            resultMap.put(keyAsInt, value);
-        }
-
-        return resultMap;
+    public int getCount(Rank rank) {
+        return resultCounts.get(rank);
     }
 }

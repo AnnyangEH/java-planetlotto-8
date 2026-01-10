@@ -67,9 +67,8 @@ public class Application {
             result.addResult(rank);
         }
 
-        Map<Integer, Integer> realResult = convertEnumMapToIntegerMap(result);
-
-        OutputView.printResult(realResult);
+        for ()
+        OutputView.printResult(result);
 
 
     }
